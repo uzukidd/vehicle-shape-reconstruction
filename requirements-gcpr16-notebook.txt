@@ -6,6 +6,9 @@ torch>=2
 open3d>=0.18,<1
 matplotlib>=3.7,<4
 pillow>=9
+# Interactive shape sliders and browser mesh display / 交互形状滑块及浏览器网格显示
+ipywidgets>=8,<9
+plotly>=5,<7
 # Notebook kernel and format validation / Notebook 内核与格式校验
 ipykernel>=6,<8
 nbformat>=5,<6
